@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base Styles - Minimalist Luxury Aesthetic */
+@layer base {
+  * {
+    @apply border-luxury-grey;
+  }
+
+  body {
+    @apply font-sans antialiased;
+    @apply bg-luxury-white text-luxury-deep-charcoal;
+    @apply transition-colors duration-300;
+  }
+
+  /* Dark Mode Base Styles */
+  body.dark {
+    @apply bg-dark-navy text-white;
+  }
+
+  /* Typography */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-semibold tracking-tight;
+    @apply text-luxury-black;
+  }
+
+  body.dark h1,
+  body.dark h2,
+  body.dark h3,
+  body.dark h4,
+  body.dark h5,
+  body.dark h6 {
+    @apply text-white;
+  }
+
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-luxury-light-grey;
+  }
+
+  body.dark ::-webkit-scrollbar-track {
+    @apply bg-dark-navy-soft;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-luxury-medium-grey rounded-full;
+  }
+
+  body.dark ::-webkit-scrollbar-thumb {
+    @apply bg-dark-navy-light;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-luxury-charcoal;
+  }
+
+  body.dark ::-webkit-scrollbar-thumb:hover {
+    @apply bg-white;
+  }
+}
+
+/* Component Styles */
+@layer components {
+  /* Spacious container */
+  .container-luxury {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Section spacing */
+  .section-spacing {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+}
+
+/* Utility Classes */
+@layer utilities {
+  /* Text selection */
+  .select-none {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  /* Smooth transitions */
+  .transition-smooth {
+    @apply transition-all duration-300 ease-in-out;
+  }
+
+  /* Glass morphism effect */
+  .glass {
+    @apply bg-white/80 backdrop-blur-md;
+  }
+
+  body.dark .glass {
+    @apply bg-dark-navy-mid/80;
+  }
+}
+
